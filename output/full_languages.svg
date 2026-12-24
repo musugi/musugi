@@ -54,14 +54,14 @@ tspan {
 </defs>
 <rect width="370" height="10" x="20" y="60" rx="5" ry="5" fill='#ccc' />
 <g clip-path="url(#roundedClip)">
-    <rect x="20" y="60" width="350" height="10" fill="#3572A5"> <title>Python 94.62%</title> </rect>
+    <rect x="20" y="60" width="350" height="10" fill="#3572A5"> <title>Python 94.59%</title> </rect>
     <rect x="370" y="60" width="14" height="10" fill="#DA5B0B"> <title>Jupyter Notebook 3.86%</title> </rect>
     <rect x="384" y="60" width="2" height="10" fill="#fedf5b"> <title>Cython 0.54%</title> </rect>
     <rect x="386" y="60" width="1" height="10" fill="#f34b7d"> <title>C++ 0.36%</title> </rect>
     <rect x="387" y="60" width="1" height="10" fill="#3D6117"> <title>TeX 0.24%</title> </rect>
-    <rect x="388" y="60" width="0" height="10" fill="#e34c26"> <title>HTML 0.12%</title> </rect>
-    <rect x="388" y="60" width="0" height="10" fill="#663399"> <title>CSS 0.08%</title> </rect>
-    <rect x="388" y="60" width="0" height="10" fill="#f1e05a"> <title>JavaScript 0.07%</title> </rect>
+    <rect x="388" y="60" width="0" height="10" fill="#e34c26"> <title>HTML 0.13%</title> </rect>
+    <rect x="388" y="60" width="0" height="10" fill="#663399"> <title>CSS 0.10%</title> </rect>
+    <rect x="388" y="60" width="0" height="10" fill="#f1e05a"> <title>JavaScript 0.09%</title> </rect>
     <rect x="388" y="60" width="0" height="10" fill="#555555"> <title>C 0.04%</title> </rect>
     <rect x="388" y="60" width="0" height="10" fill="#012456"> <title>PowerShell 0.03%</title> </rect>
     <rect x="388" y="60" width="0" height="10" fill="#89e051"> <title>Shell 0.03%</title> </rect>
@@ -70,7 +70,7 @@ tspan {
 </g>
 <g id="lang_legend">
 <circle cx="30" cy="100" r="6" fill="#3572A5" />
-<text x="46" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Python</tspan> 94.62%</text>
+<text x="46" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Python</tspan> 94.59%</text>
 <circle cx="225" cy="100" r="6" fill="#DA5B0B" />
 <text x="241" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Jupyter Notebook</tspan> 3.86%</text>
 <circle cx="30" cy="124" r="6" fill="#fedf5b" />
@@ -80,11 +80,11 @@ tspan {
 <circle cx="30" cy="148" r="6" fill="#3D6117" />
 <text x="46" y="152" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>TeX</tspan> 0.24%</text>
 <circle cx="225" cy="148" r="6" fill="#e34c26" />
-<text x="241" y="152" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>HTML</tspan> 0.12%</text>
+<text x="241" y="152" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>HTML</tspan> 0.13%</text>
 <circle cx="30" cy="172" r="6" fill="#663399" />
-<text x="46" y="176" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>CSS</tspan> 0.08%</text>
+<text x="46" y="176" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>CSS</tspan> 0.10%</text>
 <circle cx="225" cy="172" r="6" fill="#f1e05a" />
-<text x="241" y="176" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>JavaScript</tspan> 0.07%</text>
+<text x="241" y="176" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>JavaScript</tspan> 0.09%</text>
 <circle cx="30" cy="196" r="6" fill="#555555" />
 <text x="46" y="200" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>C</tspan> 0.04%</text>
 <circle cx="225" cy="196" r="6" fill="#012456" />
