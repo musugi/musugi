@@ -1,8 +1,8 @@
-name: Update Language Stats
+name: Update Profile Stats
 
 on:
     schedule:
-        - cron: "0 0 * * 1" # Every Monday
+        - cron: "0 15 * * *" # Daily at 00:00 JST
     workflow_dispatch:
 
 jobs:
@@ -27,11 +27,13 @@ jobs:
                   mkdir -p output
                   ./self-reposcope --token ${{ secrets.REPOSCOPE_TOKEN }}
 
-            # github-stats-extended の commits_year を今年に合わせる
-            - name: Update commits_year in README
+            # Calendar-based cards read 0 for this account, so build the card
+            # from the commit Search API instead.
+            - name: Generate commit activity card
               shell: bash
-              run: |
-                  sed -i "s/commits_year=[0-9]\{4\}/commits_year=$(date -u +%Y)/" README.md
+              env:
+                  GH_TOKEN: ${{ secrets.REPOSCOPE_TOKEN }}
+              run: node .github/scripts/commit-card.mjs "${{ github.repository_owner }}" output/commit_activity.svg
 
             - name: Commit and Push updated files
               shell: bash
@@ -40,10 +42,10 @@ jobs:
               run: |
                   git config --global user.name 'github-actions[bot]'
                   git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-                  git add output/*.svg README.md
+                  git add output/*.svg
                   if git diff --cached --quiet; then
                     echo "No changes to commit"
                   else
-                    git commit -m "update: language stats svg"
+                    git commit -m "update: profile stats svg"
                     git push https://x-access-token:${GH_PAT}@github.com/${{ github.repository }} HEAD:main
                   fi

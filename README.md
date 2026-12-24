@@ -15,7 +15,6 @@
 ## 👨‍💻 About Me
 I am a Research Assistant at the Waseda Institute of Political Economy (WINPEC) at Waseda University, and an Analytics Engineer at VETA Inc. in Tokyo.
 
-- 🧰 Building with
 - 🗣 Japanese (Native), English (Professional)
 - 📗 Open to any research opportunities
 
@@ -26,9 +25,6 @@ I am a Research Assistant at the Waseda Institute of Political Economy (WINPEC) 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=musugi&theme=radical" alt="GitHub Streak" width="410" />
-</p>
-
-<p align="center">
-  <img src="./output/full_languages.svg" alt="Language Stats" />
+  <img src="./output/commit_activity.svg" alt="Commit Activity" width="410" />
+  <img src="./output/full_languages.svg" alt="Most Used Languages" width="410" />
 </p>
